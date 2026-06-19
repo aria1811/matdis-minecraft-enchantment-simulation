@@ -39,19 +39,14 @@ project/
 ## How to Run
 
 1. Install Python 3.
-2. Install required libraries:
 
-```bash
-pip install -r requirements.txt
-```
-
-3. Run the simulation:
+2. Run the simulation:
 
 ```bash
 python src/main.py
 ```
 
-4. Simulation results will be generated in the `results` folder.
+3. Simulation results will be generated in the `results` folder.
 
 ## Output Files
 
