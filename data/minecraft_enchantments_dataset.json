@@ -1,0 +1,310 @@
+[
+  {
+    "item_type": "Armor",
+    "enchantment": "Protection",
+    "weight": 10,
+    "max_level": 4,
+    "mutual_exclusivity": "Protection/Fire Protection/Projectile Protection/Blast Protection"
+  },
+  {
+    "item_type": "Armor",
+    "enchantment": "Fire Protection",
+    "weight": 5,
+    "max_level": 4,
+    "mutual_exclusivity": "Protection/Fire Protection/Projectile Protection/Blast Protection"
+  },
+  {
+    "item_type": "Armor",
+    "enchantment": "Projectile Protection",
+    "weight": 5,
+    "max_level": 4,
+    "mutual_exclusivity": "Protection/Fire Protection/Projectile Protection/Blast Protection"
+  },
+  {
+    "item_type": "Armor",
+    "enchantment": "Blast Protection",
+    "weight": 2,
+    "max_level": 4,
+    "mutual_exclusivity": "Protection/Fire Protection/Projectile Protection/Blast Protection"
+  },
+  {
+    "item_type": "Armor",
+    "enchantment": "Thorns",
+    "weight": 1,
+    "max_level": 3,
+    "mutual_exclusivity": ""
+  },
+  {
+    "item_type": "Armor",
+    "enchantment": "Unbreaking",
+    "weight": 5,
+    "max_level": 3,
+    "mutual_exclusivity": ""
+  },
+  {
+    "item_type": "Boots",
+    "enchantment": "Feather Falling",
+    "weight": 5,
+    "max_level": 4,
+    "mutual_exclusivity": ""
+  },
+  {
+    "item_type": "Boots",
+    "enchantment": "Depth Strider",
+    "weight": 2,
+    "max_level": 3,
+    "mutual_exclusivity": "Frost Walker"
+  },
+  {
+    "item_type": "Helmet",
+    "enchantment": "Aqua Affinity",
+    "weight": 2,
+    "max_level": 1,
+    "mutual_exclusivity": ""
+  },
+  {
+    "item_type": "Helmet",
+    "enchantment": "Respiration",
+    "weight": 2,
+    "max_level": 3,
+    "mutual_exclusivity": ""
+  },
+  {
+    "item_type": "Sword",
+    "enchantment": "Sharpness",
+    "weight": 10,
+    "max_level": 5,
+    "mutual_exclusivity": "Smite,Bane of Arthropods"
+  },
+  {
+    "item_type": "Sword",
+    "enchantment": "Bane of Arthropods",
+    "weight": 5,
+    "max_level": 5,
+    "mutual_exclusivity": "Sharpness,Smite"
+  },
+  {
+    "item_type": "Sword",
+    "enchantment": "Smite",
+    "weight": 5,
+    "max_level": 5,
+    "mutual_exclusivity": "Sharpness,Bane of Arthropods"
+  },
+  {
+    "item_type": "Sword",
+    "enchantment": "Knockback",
+    "weight": 5,
+    "max_level": 2,
+    "mutual_exclusivity": ""
+  },
+  {
+    "item_type": "Sword",
+    "enchantment": "Fire Aspect",
+    "weight": 2,
+    "max_level": 2,
+    "mutual_exclusivity": ""
+  },
+  {
+    "item_type": "Sword",
+    "enchantment": "Looting",
+    "weight": 2,
+    "max_level": 3,
+    "mutual_exclusivity": ""
+  },
+  {
+    "item_type": "Sword",
+    "enchantment": "Sweeping Edge",
+    "weight": 2,
+    "max_level": 3,
+    "mutual_exclusivity": ""
+  },
+  {
+    "item_type": "Sword",
+    "enchantment": "Unbreaking",
+    "weight": 5,
+    "max_level": 3,
+    "mutual_exclusivity": ""
+  },
+  {
+    "item_type": "Tool",
+    "enchantment": "Fortune",
+    "weight": 2,
+    "max_level": 3,
+    "mutual_exclusivity": "Silk Touch"
+  },
+  {
+    "item_type": "Tool",
+    "enchantment": "Silk Touch",
+    "weight": 1,
+    "max_level": 1,
+    "mutual_exclusivity": "Fortune"
+  },
+  {
+    "item_type": "Tool",
+    "enchantment": "Efficiency",
+    "weight": 10,
+    "max_level": 5,
+    "mutual_exclusivity": ""
+  },
+  {
+    "item_type": "Tool",
+    "enchantment": "Unbreaking",
+    "weight": 5,
+    "max_level": 3,
+    "mutual_exclusivity": ""
+  },
+  {
+    "item_type": "Bow",
+    "enchantment": "Power",
+    "weight": 10,
+    "max_level": 5,
+    "mutual_exclusivity": ""
+  },
+  {
+    "item_type": "Bow",
+    "enchantment": "Flame",
+    "weight": 2,
+    "max_level": 1,
+    "mutual_exclusivity": ""
+  },
+  {
+    "item_type": "Bow",
+    "enchantment": "Punch",
+    "weight": 2,
+    "max_level": 2,
+    "mutual_exclusivity": ""
+  },
+  {
+    "item_type": "Bow",
+    "enchantment": "Infinity",
+    "weight": 1,
+    "max_level": 1,
+    "mutual_exclusivity": "Mending"
+  },
+  {
+    "item_type": "Bow",
+    "enchantment": "Unbreaking",
+    "weight": 5,
+    "max_level": 3,
+    "mutual_exclusivity": ""
+  },
+  {
+    "item_type": "Fishing Rod",
+    "enchantment": "Luck of the Sea",
+    "weight": 2,
+    "max_level": 3,
+    "mutual_exclusivity": ""
+  },
+  {
+    "item_type": "Fishing Rod",
+    "enchantment": "Lure",
+    "weight": 2,
+    "max_level": 3,
+    "mutual_exclusivity": ""
+  },
+  {
+    "item_type": "Fishing Rod",
+    "enchantment": "Unbreaking",
+    "weight": 5,
+    "max_level": 3,
+    "mutual_exclusivity": ""
+  },
+  {
+    "item_type": "Trident",
+    "enchantment": "Loyalty",
+    "weight": 5,
+    "max_level": 3,
+    "mutual_exclusivity": "Riptide"
+  },
+  {
+    "item_type": "Trident",
+    "enchantment": "Impaling",
+    "weight": 2,
+    "max_level": 5,
+    "mutual_exclusivity": ""
+  },
+  {
+    "item_type": "Trident",
+    "enchantment": "Riptide",
+    "weight": 2,
+    "max_level": 3,
+    "mutual_exclusivity": "Loyalty,Channeling"
+  },
+  {
+    "item_type": "Trident",
+    "enchantment": "Channeling",
+    "weight": 1,
+    "max_level": 1,
+    "mutual_exclusivity": "Riptide"
+  },
+  {
+    "item_type": "Trident",
+    "enchantment": "Unbreaking",
+    "weight": 5,
+    "max_level": 3,
+    "mutual_exclusivity": ""
+  },
+  {
+    "item_type": "Crossbow",
+    "enchantment": "Piercing",
+    "weight": 10,
+    "max_level": 4,
+    "mutual_exclusivity": "Multishot"
+  },
+  {
+    "item_type": "Crossbow",
+    "enchantment": "Quick Charge",
+    "weight": 5,
+    "max_level": 3,
+    "mutual_exclusivity": ""
+  },
+  {
+    "item_type": "Crossbow",
+    "enchantment": "Multishot",
+    "weight": 2,
+    "max_level": 1,
+    "mutual_exclusivity": "Piercing"
+  },
+  {
+    "item_type": "Crossbow",
+    "enchantment": "Unbreaking",
+    "weight": 5,
+    "max_level": 3,
+    "mutual_exclusivity": ""
+  },
+  {
+    "item_type": "Mace",
+    "enchantment": "Density",
+    "weight": 5,
+    "max_level": 5,
+    "mutual_exclusivity": "Breach,Smite,Bane of Arthropods"
+  },
+  {
+    "item_type": "Mace",
+    "enchantment": "Breach",
+    "weight": 2,
+    "max_level": 4,
+    "mutual_exclusivity": "Density"
+  },
+  {
+    "item_type": "Mace",
+    "enchantment": "Unbreaking",
+    "weight": 5,
+    "max_level": 3,
+    "mutual_exclusivity": ""
+  },
+  {
+    "item_type": "Spear",
+    "enchantment": "Lunge",
+    "weight": 5,
+    "max_level": 3,
+    "mutual_exclusivity": ""
+  },
+  {
+    "item_type": "Spear",
+    "enchantment": "Unbreaking",
+    "weight": 5,
+    "max_level": 3,
+    "mutual_exclusivity": ""
+  }
+]

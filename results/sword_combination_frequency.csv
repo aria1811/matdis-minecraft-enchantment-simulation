@@ -1,0 +1,125 @@
+Combination,Frequency,Probability
+Sharpness,13731,0.13731
+Unbreaking,7018,0.07018
+Bane of Arthropods,6957,0.06957
+Knockback,6873,0.06873
+Smite,6851,0.06851
+"Sharpness, Unbreaking",4983,0.04983
+"Knockback, Sharpness",4854,0.04854
+Sweeping Edge,2906,0.02906
+Fire Aspect,2834,0.02834
+Looting,2804,0.02804
+"Bane of Arthropods, Unbreaking",2493,0.02493
+"Smite, Unbreaking",2457,0.02457
+"Bane of Arthropods, Knockback",2427,0.02427
+"Knockback, Smite",2396,0.02396
+"Fire Aspect, Sharpness",1962,0.01962
+"Sharpness, Sweeping Edge",1953,0.01953
+"Looting, Sharpness",1866,0.01866
+"Knockback, Unbreaking",1728,0.01728
+"Knockback, Sharpness, Unbreaking",1499,0.01499
+"Fire Aspect, Smite",1017,0.01017
+"Smite, Sweeping Edge",991,0.00991
+"Bane of Arthropods, Sweeping Edge",957,0.00957
+"Bane of Arthropods, Looting",950,0.0095
+"Looting, Smite",930,0.0093
+"Bane of Arthropods, Fire Aspect",919,0.00919
+"Knockback, Smite, Unbreaking",772,0.00772
+"Bane of Arthropods, Knockback, Unbreaking",749,0.00749
+"Looting, Unbreaking",682,0.00682
+"Knockback, Looting",679,0.00679
+"Knockback, Sweeping Edge",641,0.00641
+"Fire Aspect, Knockback",638,0.00638
+"Fire Aspect, Unbreaking",635,0.00635
+"Sweeping Edge, Unbreaking",609,0.00609
+"Knockback, Looting, Sharpness",565,0.00565
+"Looting, Sharpness, Unbreaking",551,0.00551
+"Knockback, Sharpness, Sweeping Edge",535,0.00535
+"Fire Aspect, Knockback, Sharpness",528,0.00528
+"Fire Aspect, Sharpness, Unbreaking",504,0.00504
+"Sharpness, Sweeping Edge, Unbreaking",496,0.00496
+"Fire Aspect, Smite, Unbreaking",294,0.00294
+"Smite, Sweeping Edge, Unbreaking",276,0.00276
+"Bane of Arthropods, Sweeping Edge, Unbreaking",272,0.00272
+"Looting, Sweeping Edge",271,0.00271
+"Fire Aspect, Knockback, Smite",271,0.00271
+"Bane of Arthropods, Fire Aspect, Unbreaking",265,0.00265
+"Looting, Smite, Unbreaking",263,0.00263
+"Bane of Arthropods, Fire Aspect, Knockback",259,0.00259
+"Knockback, Smite, Sweeping Edge",258,0.00258
+"Bane of Arthropods, Looting, Unbreaking",255,0.00255
+"Bane of Arthropods, Knockback, Sweeping Edge",247,0.00247
+"Bane of Arthropods, Knockback, Looting",241,0.00241
+"Knockback, Looting, Smite",238,0.00238
+"Fire Aspect, Sweeping Edge",238,0.00238
+"Fire Aspect, Looting",230,0.0023
+"Fire Aspect, Looting, Sharpness",191,0.00191
+"Fire Aspect, Sharpness, Sweeping Edge",185,0.00185
+"Knockback, Sharpness, Sweeping Edge, Unbreaking",162,0.00162
+"Knockback, Looting, Sharpness, Unbreaking",161,0.00161
+"Looting, Sharpness, Sweeping Edge",155,0.00155
+"Fire Aspect, Knockback, Sharpness, Unbreaking",142,0.00142
+"Knockback, Looting, Unbreaking",137,0.00137
+"Knockback, Sweeping Edge, Unbreaking",108,0.00108
+"Fire Aspect, Knockback, Unbreaking",104,0.00104
+"Fire Aspect, Smite, Sweeping Edge",94,0.00094
+"Bane of Arthropods, Looting, Sweeping Edge",94,0.00094
+"Looting, Smite, Sweeping Edge",87,0.00087
+"Bane of Arthropods, Fire Aspect, Looting",87,0.00087
+"Knockback, Smite, Sweeping Edge, Unbreaking",86,0.00086
+"Bane of Arthropods, Fire Aspect, Knockback, Unbreaking",84,0.00084
+"Bane of Arthropods, Knockback, Looting, Unbreaking",84,0.00084
+"Fire Aspect, Looting, Smite",83,0.00083
+"Bane of Arthropods, Fire Aspect, Sweeping Edge",78,0.00078
+"Fire Aspect, Knockback, Smite, Unbreaking",74,0.00074
+"Bane of Arthropods, Knockback, Sweeping Edge, Unbreaking",73,0.00073
+"Knockback, Looting, Smite, Unbreaking",55,0.00055
+"Knockback, Looting, Sharpness, Sweeping Edge",51,0.00051
+"Looting, Sharpness, Sweeping Edge, Unbreaking",40,0.0004
+"Fire Aspect, Knockback, Looting, Sharpness",40,0.0004
+"Fire Aspect, Knockback, Looting",37,0.00037
+"Fire Aspect, Sharpness, Sweeping Edge, Unbreaking",36,0.00036
+"Fire Aspect, Sweeping Edge, Unbreaking",35,0.00035
+"Fire Aspect, Knockback, Sweeping Edge",34,0.00034
+"Fire Aspect, Knockback, Looting, Smite",34,0.00034
+"Fire Aspect, Looting, Sharpness, Unbreaking",33,0.00033
+"Looting, Sweeping Edge, Unbreaking",31,0.00031
+"Knockback, Looting, Sweeping Edge",31,0.00031
+"Fire Aspect, Knockback, Sharpness, Sweeping Edge",30,0.0003
+"Fire Aspect, Looting, Unbreaking",29,0.00029
+"Fire Aspect, Looting, Smite, Unbreaking",27,0.00027
+"Bane of Arthropods, Knockback, Looting, Sweeping Edge",26,0.00026
+"Bane of Arthropods, Fire Aspect, Knockback, Sweeping Edge",25,0.00025
+"Bane of Arthropods, Fire Aspect, Looting, Unbreaking",24,0.00024
+"Fire Aspect, Knockback, Smite, Sweeping Edge",23,0.00023
+"Bane of Arthropods, Fire Aspect, Knockback, Looting",22,0.00022
+"Fire Aspect, Smite, Sweeping Edge, Unbreaking",19,0.00019
+"Looting, Smite, Sweeping Edge, Unbreaking",19,0.00019
+"Fire Aspect, Knockback, Looting, Sharpness, Unbreaking",17,0.00017
+"Bane of Arthropods, Fire Aspect, Sweeping Edge, Unbreaking",17,0.00017
+"Knockback, Looting, Smite, Sweeping Edge",16,0.00016
+"Bane of Arthropods, Looting, Sweeping Edge, Unbreaking",16,0.00016
+"Fire Aspect, Knockback, Sharpness, Sweeping Edge, Unbreaking",15,0.00015
+"Knockback, Looting, Sharpness, Sweeping Edge, Unbreaking",14,0.00014
+"Fire Aspect, Looting, Sharpness, Sweeping Edge",14,0.00014
+"Fire Aspect, Looting, Sweeping Edge",10,0.0001
+"Bane of Arthropods, Fire Aspect, Knockback, Looting, Unbreaking",9,9e-05
+"Fire Aspect, Knockback, Looting, Smite, Unbreaking",8,8e-05
+"Bane of Arthropods, Knockback, Looting, Sweeping Edge, Unbreaking",8,8e-05
+"Fire Aspect, Knockback, Smite, Sweeping Edge, Unbreaking",8,8e-05
+"Bane of Arthropods, Fire Aspect, Looting, Sweeping Edge",7,7e-05
+"Fire Aspect, Knockback, Sweeping Edge, Unbreaking",7,7e-05
+"Bane of Arthropods, Fire Aspect, Knockback, Sweeping Edge, Unbreaking",6,6e-05
+"Fire Aspect, Knockback, Looting, Sharpness, Sweeping Edge",6,6e-05
+"Knockback, Looting, Sweeping Edge, Unbreaking",5,5e-05
+"Knockback, Looting, Smite, Sweeping Edge, Unbreaking",5,5e-05
+"Bane of Arthropods, Fire Aspect, Knockback, Looting, Sweeping Edge",4,4e-05
+"Fire Aspect, Knockback, Looting, Unbreaking",4,4e-05
+"Bane of Arthropods, Fire Aspect, Looting, Sweeping Edge, Unbreaking",4,4e-05
+"Fire Aspect, Knockback, Looting, Sharpness, Sweeping Edge, Unbreaking",3,3e-05
+"Fire Aspect, Looting, Smite, Sweeping Edge",3,3e-05
+"Fire Aspect, Looting, Sharpness, Sweeping Edge, Unbreaking",2,2e-05
+"Bane of Arthropods, Fire Aspect, Knockback, Looting, Sweeping Edge, Unbreaking",1,1e-05
+"Fire Aspect, Knockback, Looting, Smite, Sweeping Edge, Unbreaking",1,1e-05
+"Fire Aspect, Knockback, Looting, Sweeping Edge",1,1e-05
+"Fire Aspect, Looting, Sweeping Edge, Unbreaking",1,1e-05
